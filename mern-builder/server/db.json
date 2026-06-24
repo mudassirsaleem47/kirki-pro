@@ -1,0 +1,62 @@
+{
+  "projects": [
+    {
+      "_id": "m2nj4k7mqqp2ea7",
+      "name": "hj",
+      "description": "A standalone visual builder website",
+      "globalStyles": {
+        "style_global": {
+          "id": "style_global",
+          "name": "global-class",
+          "isGlobal": true,
+          "styles": {
+            "color": "red"
+          }
+        }
+      },
+      "customFonts": [],
+      "createdAt": "2026-06-23T13:42:53.647Z",
+      "updatedAt": "2026-06-23T13:55:05.806Z",
+      "userSavedData": {
+        "variableData": {
+          "data": [
+            {
+              "title": "Colors",
+              "key": "color",
+              "variables": [
+                {
+                  "id": "col_primary",
+                  "value": {
+                    "default": "#ff0000"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "pages": [
+    {
+      "_id": "pfujtyomqqp2ea9",
+      "projectId": "m2nj4k7mqqp2ea7",
+      "title": "Home Page",
+      "slug": "home",
+      "blocks": null,
+      "styles": {
+        "style_local": {
+          "id": "style_local",
+          "name": "local-class",
+          "styles": {
+            "color": "blue"
+          }
+        }
+      },
+      "createdAt": "2026-06-23T13:42:53.649Z",
+      "updatedAt": "2026-06-23T13:55:05.762Z"
+    }
+  ],
+  "symbols": [],
+  "forms": []
+}

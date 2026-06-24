@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --main-bg: 18, 18, 18; /* #121212 */
+  --surface-bg: 29, 29, 31; /* #1d1d1f */
+  --surface-hover: 38, 38, 41; /* #262629 */
+  --text-primary: 253, 253, 253; /* #fdfdfd */
+  --text-secondary: 156, 163, 175; /* #9ca3af */
+  --border-color: 43, 43, 43; /* #2b2b2b */
+  --shadow-premium-val: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+}
+
+/* Global Body Styles */
+html,
+body {
+  background-color: rgb(var(--main-bg));
+  color: rgb(var(--text-primary));
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Slim Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* UrduCraft Dropdown Menu Compatibility Overrides */
+.bg-zinc-650 {
+  background-color: #202023 !important;
+}
+.bg-zinc-800\/80 {
+  background-color: rgba(39, 39, 42, 0.8) !important;
+}
+.hover\:bg-zinc-800\/80:hover {
+  background-color: rgba(39, 39, 42, 0.8) !important;
+}
+.focus\:bg-zinc-800\/80:focus {
+  background-color: rgba(39, 39, 42, 0.8) !important;
+}
+.border-zinc-800\/80 {
+  border-color: rgba(39, 39, 42, 0.8) !important;
+}
+.text-zinc-300 {
+  color: #d4d4d8 !important;
+}
+.text-zinc-100 {
+  color: #f4f4f5 !important;
+}
